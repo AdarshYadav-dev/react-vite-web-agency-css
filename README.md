@@ -1,23 +1,20 @@
-# 🌐 React Vite Web Agency (CSS Version)
+#  React Vite Web Agency (CSS Version)
 
-A modern and responsive **Web Agency Landing Page** built using **React + Vite** and **pure CSS**.  
+A modern and responsive **Web Agency Landing Page** built using **React with Vite** and **pure CSS**.  
 This project is a conversion of a TailwindCSS design into a clean CSS-based React structure.
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
-- ⚛️ **React** — Component-based UI  
-- ⚡ **Vite** — Super-fast build tool  
-- 🎨 **CSS3** — Custom styling (converted from Tailwind)  
-- 🖼️ **Responsive Design** — Mobile-first layout
-
----
-
+-  **React** — Component-based UI  
+-  **Vite** — Super-fast build tool  
+-  **CSS3** — Custom styling (converted from Tailwind)  
+-  **Responsive Design** — Mobile-first layout
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 Clone the repository and run the following commands:
 
